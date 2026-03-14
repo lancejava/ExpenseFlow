@@ -1,0 +1,15 @@
+{
+  "name": "expense-manager-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "packages/contracts"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace frontend",
+    "lint": "npm run lint --workspace frontend",
+    "typecheck": "npm run typecheck --workspace packages/contracts && npm run typecheck --workspace frontend",
+    "test": "npm run test --workspace packages/contracts && npm run test --workspace frontend"
+  }
+}

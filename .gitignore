@@ -1,0 +1,17 @@
+.DS_Store
+.next/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+node_modules/
+dist/
+coverage/
+tmp/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
